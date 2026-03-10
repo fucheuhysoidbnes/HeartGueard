@@ -1,0 +1,25 @@
+# HeartGuard Backend — Dependencies
+# Cài đặt: pip install -r requirements.txt
+
+# Web Framework
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+
+# Database
+sqlalchemy==2.0.30
+pymysql==1.1.1
+cryptography==42.0.8       # Cần cho pymysql kết nối SSL
+
+# Settings
+pydantic[email]==2.7.1
+pydantic-settings==2.3.4
+
+# Auth & Security
+python-jose[cryptography]==3.3.0   # JWT
+passlib[bcrypt]==1.7.4              # Bcrypt hash password
+
+# ML (phải khớp version với model gốc)
+scikit-learn==1.5.0
+joblib==1.4.2
+numpy==1.26.4
+pandas==2.2.2
