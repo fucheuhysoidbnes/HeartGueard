@@ -66,7 +66,9 @@ class Prediction(Base):
     # Kết quả
     risk_score = Column(DECIMAL(5, 2), nullable=False)   # VD: 72.45 (%)
     risk_label = Column(Enum("LOW", "MEDIUM", "HIGH"), nullable=False)
+    is_self    = Column(Boolean, default=True, nullable=False)  # ← THÊM
 
     created_at = Column(DateTime, default=datetime.utcnow)
 
     user = relationship("User", back_populates="predictions")
+    
